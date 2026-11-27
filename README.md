@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Processing-100%25_In--Browser-89917B?style=flat-square&labelColor=30352B" alt="100% In-Browser" />
   <img src="https://img.shields.io/badge/Server_Uploads-0_Bytes-F33B91?style=flat-square&labelColor=30352B" alt="0 Bytes Sent" />
   <img src="https://img.shields.io/badge/Engine-Web_Worker_%2B_TypeScript-242720?style=flat-square&labelColor=30352B" alt="Web Worker and TypeScript" />
-  <img src="https://img.shields.io/badge/CSP-connect--src_'self'-89917B?style=flat-square&labelColor=30352B" alt="Strict CSP" />
+  <img src="https://img.shields.io/badge/CSP-connect--src_%27self%27-89917B?style=flat-square&labelColor=30352B" alt="Strict CSP" />
 </p>
 
 <p align="center">
