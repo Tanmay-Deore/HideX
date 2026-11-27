@@ -1,0 +1,16 @@
+{
+  "name": "HIDEX",
+  "short_name": "HIDEX",
+  "description": "Privacy, without the complexity. Local-first data sanitization and minimization platform.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#30352B",
+  "theme_color": "#30352B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

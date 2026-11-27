@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" fill="none">
+  <style>
+    .scan-beam {
+      animation: scanSweep 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    .bar-1 { transform-box: fill-box; transform-origin: left center; animation: wipeBar 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; animation-delay: 0s; }
+    .bar-2 { transform-box: fill-box; transform-origin: left center; animation: wipeBar 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; animation-delay: 0.25s; }
+    .bar-3 { transform-box: fill-box; transform-origin: left center; animation: wipeBar 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; animation-delay: 0.5s; }
+    .bar-4 { transform-box: fill-box; transform-origin: left center; animation: wipeBar 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite; animation-delay: 0.75s; }
+    .rose-pulse {
+      animation: pulseDot 2.4s ease-in-out infinite;
+    }
+    .ribbon-float {
+      animation: ribbonDrift 6s ease-in-out infinite alternate;
+    }
+    .underline-draw {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: underlineSlide 5.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+    }
+    @keyframes scanSweep {
+      0%, 10% { transform: translateY(0px); opacity: 0; }
+      15% { opacity: 1; }
+      52% { transform: translateY(152px); opacity: 1; }
+      58%, 100% { transform: translateY(152px); opacity: 0; }
+    }
+    @keyframes wipeBar {
+      0%, 16% { transform: scaleX(0); opacity: 0.95; }
+      28%, 78% { transform: scaleX(1); opacity: 0.96; }
+      90%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 0.55; transform: scale(0.92); }
+      50% { opacity: 1; transform: scale(1.18); }
+    }
+    @keyframes ribbonDrift {
+      0% { transform: translateY(0px); }
+      100% { transform: translateY(-6px); }
+    }
+    @keyframes underlineSlide {
+      0%, 10% { transform: scaleX(0.35); }
+      40%, 75% { transform: scaleX(1); }
+      100% { transform: scaleX(0.35); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .scan-beam, .bar-1, .bar-2, .bar-3, .bar-4, .rose-pulse, .ribbon-float, .underline-draw {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Smoked Olive backdrop -->
+  <rect width="1200" height="360" fill="#30352B" />
+
+  <!-- Architectural hairlines -->
+  <line x1="0" y1="68" x2="1200" y2="68" stroke="#D8D0BD" stroke-opacity="0.12" stroke-width="1" />
+  <line x1="0" y1="306" x2="1200" y2="306" stroke="#D8D0BD" stroke-opacity="0.12" stroke-width="1" />
+  <line x1="690" y1="0" x2="690" y2="360" stroke="#D8D0BD" stroke-opacity="0.12" stroke-width="1" />
+
+  <!-- Top status bar -->
+  <g transform="translate(56, 30)">
+    <rect x="0" y="0" width="24" height="24" stroke="#D8D0BD" stroke-width="1.4" />
+    <path d="M5.5 7L16.5 18" stroke="#D8D0BD" stroke-width="2.2" />
+    <path d="M18.5 7L7.5 18" stroke="#D8D0BD" stroke-width="2.2" />
+    <circle cx="17.5" cy="6.5" r="1.8" fill="#F33B91" />
+    <text x="36" y="17" fill="#D8D0BD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700" letter-spacing="0.14em">HIDEX</text>
+
+    <circle cx="132" cy="12" r="3.5" fill="#89917B" />
+    <text x="144" y="16" fill="#A9A596" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.14em">LOCAL-FIRST BROWSER SANITIZER</text>
+  </g>
+
+  <!-- Left editorial typography -->
+  <g transform="translate(56, 152)">
+    <text x="0" y="0" fill="#D8D0BD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="60" font-weight="700" letter-spacing="-0.03em">COLLECT LESS.</text>
+    <text x="0" y="64" fill="#D8D0BD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="60" font-weight="700" letter-spacing="-0.03em">PROTECT MORE.</text>
+    <rect class="underline-draw" x="268" y="76" width="196" height="3.5" fill="#F33B91" />
+    <text x="0" y="114" fill="#A9A596" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18" font-weight="400">Privacy, without the complexity.</text>
+  </g>
+
+  <!-- Bottom hairline telemetry -->
+  <text x="56" y="336" fill="#A9A596" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.14em">01 DETECT  ·  02 REVIEW  ·  03 PROTECT</text>
+  <text x="720" y="336" fill="#89917B" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" letter-spacing="0.14em">OUTGOING PAYLOAD REQUESTS: 0 BYTES</text>
+
+  <!-- Right animated redaction card & ribbon spine -->
+  <g class="ribbon-float" transform="translate(724, 86)">
+    <!-- Viewfinder corner brackets -->
+    <path d="M0 14V0H14M406 0H420V14M0 190V204H14M406 204H420V190" stroke="#D8D0BD" stroke-opacity="0.7" stroke-width="1.5" />
+    <rect x="0" y="0" width="420" height="204" fill="#242720" fill-opacity="0.55" stroke="#D8D0BD" stroke-opacity="0.22" />
+
+    <text x="18" y="24" fill="#A9A596" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" letter-spacing="0.14em">INTAKE_EXPORT.CSV · IN-MEMORY</text>
+    <circle class="rose-pulse" cx="396" cy="20" r="3.5" fill="#F33B91" style="transform-box: fill-box; transform-origin: center;" />
+
+    <!-- Sample lines + animated redaction wipes -->
+    <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">
+      <text x="18" y="58" fill="#A9A596" font-size="10">EMAIL</text>
+      <text x="108" y="58" fill="#D8D0BD">aarav@example.com</text>
+      <rect class="bar-1" x="104" y="44" width="168" height="19" fill="#D8D0BD" />
+      <text x="336" y="58" fill="#89917B" font-size="10">USER_01</text>
+
+      <text x="18" y="96" fill="#A9A596" font-size="10">MOBILE</text>
+      <text x="108" y="96" fill="#D8D0BD">+91 98765 43210</text>
+      <rect class="bar-2" x="104" y="82" width="152" height="19" fill="#D8D0BD" />
+      <text x="336" y="96" fill="#89917B" font-size="10">PHONE_01</text>
+
+      <text x="18" y="134" fill="#A9A596" font-size="10">PAN</text>
+      <text x="108" y="134" fill="#D8D0BD">ABCDE1234F</text>
+      <rect class="bar-3" x="104" y="120" width="118" height="19" fill="#D8D0BD" />
+      <text x="336" y="134" fill="#89917B" font-size="10">XXXXX1234X</text>
+
+      <text x="18" y="172" fill="#A9A596" font-size="10">AADHAAR</text>
+      <text x="108" y="172" fill="#D8D0BD">2345 6789 0123</text>
+      <rect class="bar-4" x="104" y="158" width="144" height="19" fill="#D8D0BD" />
+      <text x="336" y="172" fill="#89917B" font-size="10">XXXX 0123</text>
+    </g>
+
+    <!-- Rose Voltage scan hairline -->
+    <rect class="scan-beam" x="8" y="36" width="404" height="2" fill="#F33B91" />
+  </g>
+</svg>

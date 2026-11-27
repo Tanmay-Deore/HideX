@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#30352B"/>
+  <path d="M720 -40 C860 120, 740 290, 920 430 C1040 520, 1120 600, 1180 680" stroke="#D8D0BD" stroke-opacity="0.22" stroke-width="1.5"/>
+  <g transform="translate(760 80) rotate(-14)">
+    <rect x="0" y="0" width="220" height="140" fill="#30352B" stroke="#D8D0BD" stroke-opacity="0.45" stroke-width="1.5"/>
+    <line x1="22" y1="36" x2="145" y2="36" stroke="#D8D0BD" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="22" y="54" width="160" height="14" fill="#D8D0BD"/>
+    <line x1="22" y1="90" x2="178" y2="90" stroke="#D8D0BD" stroke-opacity="0.35" stroke-width="2"/>
+    <rect x="22" y="106" width="110" height="14" fill="#D8D0BD"/>
+    <circle cx="192" cy="61" r="4.5" fill="#F33B91"/>
+  </g>
+  <g transform="translate(830 225) rotate(8)">
+    <rect x="0" y="0" width="240" height="150" fill="#30352B" stroke="#D8D0BD" stroke-opacity="0.65" stroke-width="1.5"/>
+    <rect x="24" y="34" width="180" height="16" fill="#D8D0BD"/>
+    <rect x="24" y="68" width="132" height="16" fill="#D8D0BD"/>
+    <rect x="24" y="102" width="164" height="16" fill="#D8D0BD"/>
+    <circle cx="212" cy="42" r="4.5" fill="#F33B91"/>
+  </g>
+  <g transform="translate(710 385) rotate(-6)">
+    <rect x="0" y="0" width="230" height="140" fill="#30352B" stroke="#D8D0BD" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="24" y="36" width="150" height="14" fill="#D8D0BD"/>
+    <rect x="24" y="68" width="175" height="14" fill="#D8D0BD"/>
+    <rect x="24" y="100" width="120" height="14" fill="#D8D0BD"/>
+  </g>
+  <g transform="translate(88 92)">
+    <rect x="0" y="0" width="44" height="44" stroke="#D8D0BD" stroke-width="1.75"/>
+    <path d="M10 12L31 33" stroke="#D8D0BD" stroke-width="3.2"/>
+    <path d="M34 12L13 33" stroke="#D8D0BD" stroke-width="3.2"/>
+    <circle cx="33" cy="11" r="3.2" fill="#F33B91"/>
+    <text x="64" y="32" fill="#D8D0BD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="700" letter-spacing="0.08em">HIDEX</text>
+  </g>
+  <text x="88" y="340" fill="#D8D0BD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="84" font-weight="600" letter-spacing="-0.03em">COLLECT LESS.</text>
+  <text x="88" y="432" fill="#D8D0BD" font-family="ui-sans-serif, system-ui, sans-serif" font-size="84" font-weight="600" letter-spacing="-0.03em">PROTECT MORE.</text>
+  <line x1="88" y1="454" x2="368" y2="454" stroke="#F33B91" stroke-width="3"/>
+  <text x="88" y="510" fill="#A9A596" font-family="ui-monospace, monospace" font-size="20" letter-spacing="0.06em">PRIVACY, WITHOUT THE COMPLEXITY. · LOCAL IN YOUR BROWSER</text>
+</svg>

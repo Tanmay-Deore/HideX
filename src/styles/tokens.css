@@ -1,0 +1,42 @@
+:root {
+  /* Strict HIDEX 8-Color Palette */
+  --olive: #30352B;
+  --champagne: #D8D0BD;
+  --rose: #F33B91;
+  --ivory: #F3F0E8;
+  --graphite: #242720;
+  --stone: #A9A596;
+  --sage: #89917B;
+  --titanium: #B8B6AC;
+
+  /* Structural hairlines & subtle alpha tokens derived strictly from the 8 palette colors */
+  --hairline-dark: rgba(216, 208, 189, 0.18);
+  --hairline-dark-strong: rgba(216, 208, 189, 0.38);
+  --hairline-light: rgba(36, 39, 32, 0.14);
+  --hairline-light-strong: rgba(36, 39, 32, 0.32);
+
+  --surface-dark-elevated: rgba(36, 39, 32, 0.55);
+  --surface-light-elevated: rgba(216, 208, 189, 0.28);
+  --rose-tint: rgba(243, 59, 145, 0.12);
+  --rose-border: rgba(243, 59, 145, 0.45);
+  --sage-tint: rgba(137, 145, 123, 0.16);
+  --sage-border: rgba(137, 145, 123, 0.48);
+
+  /* Accessible secondary text on light ivory (derived from graphite/olive to keep >= 4.5:1) */
+  --ink-light-muted: rgba(36, 39, 32, 0.72);
+  --ink-light-ghost: rgba(36, 39, 32, 0.24);
+  --ink-dark-ghost: rgba(216, 208, 189, 0.26);
+
+  /* Typography */
+  --font-sans: 'Inter Tight', ui-sans-serif, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease-signature: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-shutter: cubic-bezier(0.87, 0, 0.13, 1);
+
+  /* Layout */
+  --nav-height: 64px;
+  --container-max: 1440px;
+  --gutter: clamp(20px, 4vw, 56px);
+}
